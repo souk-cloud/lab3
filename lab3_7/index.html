@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><meta charset="UTF-8"><title>Linux C HTTP & CGI Server</title></head>
+<body>
+  <h1>리눅스 TCP 소켓 미니 웹서버</h1>
+  <h3>1. HTTP GET 방식 CGI 호출</h3>
+  <form action="/cgi-bin/hello.cgi" method="GET">
+    이름: <input type="text" name="name" value="HongGilDong">
+    <input type="submit" value="GET 전송">
+  </form>
+  <hr>
+  <h3>2. HTTP POST 방식 CGI 호출</h3>
+  <form action="/cgi-bin/hello.cgi" method="POST">
+    메시지: <input type="text" name="msg" value="Hello_POST_CGI">
+    <input type="submit" value="POST 전송">
+  </form>
+</body>
+</html>
